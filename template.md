@@ -76,3 +76,10 @@ curl -v https://httpbin.org/get
 ## What it means (my words)
 
 ## Interview question and my answer
+"A customer emails: 'Your API isn't working.' They attached a screenshot of an error from their app. Why might you ask them to run the request with curl -v and send you the output instead?"
+
+"A screenshot only shows me the symptom, not the cause. It's the customer's app summarizing the error. curl -v shows me the raw request and response: the > lines are what was sent, the < lines are what came back, plus the connection details. That tells me which side the problem is on.
+
+Running the request outside their app also tells me whether our API is failing or their code is building the request wrong.
+
+When I ask for it, I'd politely ask them to replace their API key or token with 'REDACTED', along with any card or account numbers, because curl -v prints headers in plain text."
