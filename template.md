@@ -74,6 +74,5 @@ curl -v https://httpbin.org/get
 * Connection #0 to host httpbin.org left intact
 ```
 ## What it means (my words)
-Initial information about my connection settings
 
 ## Interview question and my answer
